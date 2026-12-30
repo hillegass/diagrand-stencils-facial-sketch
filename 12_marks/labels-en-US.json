@@ -1,0 +1,13 @@
+{
+  "name": "Distinguishing Marks",
+  "description": "Facial distinguishing marks: Scar, Mole, Freckles, Dimples, or Bandage.",
+  "when_to_use": "Add identifying marks anywhere on the face.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "type": "Mark Type"
+  },
+  "param_help": {
+    "type": "Scar, Mole, Freckles, Dimples, or Bandage."
+  },
+  "examples": []
+}

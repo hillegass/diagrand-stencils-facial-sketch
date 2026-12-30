@@ -1,0 +1,34 @@
+{
+  "api": 1,
+  "name": "Distinguishing Marks",
+  "keywords": [
+    "scar",
+    "mole",
+    "freckles",
+    "dimples",
+    "bandage",
+    "mark",
+    "portrait",
+    "sketch"
+  ],
+  "default_size": [
+    72,
+    48
+  ],
+  "inspectors": [
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "type": [
+      "Scar",
+      "Mole",
+      "Freckles",
+      "Dimples",
+      "Bandage"
+    ]
+  },
+  "default_values": {
+    "type": "Scar"
+  }
+}

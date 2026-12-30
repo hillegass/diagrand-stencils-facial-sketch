@@ -1,0 +1,43 @@
+{
+  "api": 1,
+  "name": "Head & Jaw",
+  "keywords": [
+    "head",
+    "face",
+    "jaw",
+    "portrait",
+    "sketch",
+    "forensic",
+    "composite"
+  ],
+  "default_size": [
+    200,
+    260
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "shape": [
+      "Oval",
+      "Round",
+      "Square",
+      "Heart",
+      "Long",
+      "Diamond"
+    ],
+    "jaw_width": "f:0.75..=1.25",
+    "age_lines": [
+      "None",
+      "Light",
+      "Deep"
+    ]
+  },
+  "default_values": {
+    "shape": "Oval",
+    "jaw_width": 1.0,
+    "age_lines": "Light"
+  }
+}

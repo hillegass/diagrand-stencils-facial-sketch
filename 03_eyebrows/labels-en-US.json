@@ -1,0 +1,17 @@
+{
+  "name": "Eyebrows",
+  "description": "Realistic graphite-shaded eyebrows with tilt (furrowed to raised) and thickness control.",
+  "when_to_use": "Place directly above Eyes.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style",
+    "tilt": "Tilt",
+    "thickness": "Thickness"
+  },
+  "param_help": {
+    "style": "Natural, Arched, Straight, Bushy, Thin, or Unibrow.",
+    "tilt": "Negative = furrowed/stern, Positive = raised/worried.",
+    "thickness": "Scales brow fullness (0.6..=1.6)."
+  },
+  "examples": []
+}

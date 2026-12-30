@@ -1,0 +1,17 @@
+{
+  "name": "Nose",
+  "description": "Realistic graphite forensic-sketch nose with layered tonal shading, highlights, and 6 anatomical styles.",
+  "when_to_use": "Place at the center of Head & Jaw between Eyes and Mouth.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style",
+    "width": "Width",
+    "nostrils": "Nostrils"
+  },
+  "param_help": {
+    "style": "Straight, Aquiline, Button, Broad, Bulbous, or Long.",
+    "width": "Scales overall nose width (0.7..=1.4).",
+    "nostrils": "Subtle or Flared nostril wings."
+  },
+  "examples": []
+}

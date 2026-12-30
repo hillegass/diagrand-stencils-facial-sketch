@@ -1,0 +1,35 @@
+{
+  "api": 1,
+  "name": "Headwear",
+  "keywords": [
+    "hat",
+    "cap",
+    "beanie",
+    "fedora",
+    "hood",
+    "bandana",
+    "headwear",
+    "sketch"
+  ],
+  "default_size": [
+    230,
+    124
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Baseball Cap",
+      "Beanie",
+      "Fedora",
+      "Hood",
+      "Bandana"
+    ]
+  },
+  "default_values": {
+    "style": "Baseball Cap"
+  }
+}

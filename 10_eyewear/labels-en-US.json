@@ -1,0 +1,15 @@
+{
+  "name": "Eyewear",
+  "description": "Eyeglasses and sunglasses sized to fit over Eyes (6 styles).",
+  "when_to_use": "Place directly over Eyes.",
+  "magnets_help": "Bridge center magnet.",
+  "params": {
+    "style": "Frame Style",
+    "tinted": "Tinted Lenses"
+  },
+  "param_help": {
+    "style": "Rectangular, Round, Aviator, Cat-Eye, Rimless, or Sunglasses.",
+    "tinted": "Darkens lenses for sunglasses or photochromic tint."
+  },
+  "examples": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Beard",
+  "description": "Realistic graphite-shaded beard sized for the 200 \u00d7 260 pt Head & Jaw (7 styles).",
+  "when_to_use": "Place over the lower half of Head & Jaw.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style"
+  },
+  "param_help": {
+    "style": "Short Boxed, Stubble, Goatee, Van Dyke, Chinstrap, Full, or Mutton Chops."
+  },
+  "examples": []
+}

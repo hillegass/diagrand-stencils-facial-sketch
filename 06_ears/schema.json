@@ -1,0 +1,37 @@
+{
+  "api": 1,
+  "name": "Ears",
+  "keywords": [
+    "ears",
+    "earrings",
+    "portrait",
+    "sketch",
+    "forensic"
+  ],
+  "default_size": [
+    228,
+    68
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Close",
+      "Protruding",
+      "Small",
+      "Large"
+    ],
+    "earrings": [
+      "None",
+      "Studs",
+      "Hoops"
+    ]
+  },
+  "default_values": {
+    "style": "Close",
+    "earrings": "None"
+  }
+}

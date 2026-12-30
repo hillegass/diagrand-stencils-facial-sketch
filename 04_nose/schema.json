@@ -1,0 +1,42 @@
+{
+  "api": 1,
+  "name": "Nose",
+  "keywords": [
+    "nose",
+    "aquiline",
+    "button",
+    "broad",
+    "bulbous",
+    "portrait",
+    "sketch",
+    "forensic"
+  ],
+  "default_size": [
+    64,
+    88
+  ],
+  "inspectors": [
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Straight",
+      "Aquiline",
+      "Button",
+      "Broad",
+      "Bulbous",
+      "Long"
+    ],
+    "width": "f:0.7..=1.4",
+    "nostrils": [
+      "Subtle",
+      "Flared"
+    ]
+  },
+  "default_values": {
+    "style": "Straight",
+    "width": 1.0,
+    "nostrils": "Subtle"
+  }
+}

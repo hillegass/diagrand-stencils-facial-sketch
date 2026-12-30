@@ -1,0 +1,9 @@
+id = "aaron.facial_sketch"
+name = "Facial Sketch"
+version = "1.0.0"
+author = "Aaron Hillegass"
+license = "MIT"
+repository = "https://github.com/hillegass/diagrand-stencils-facial-sketch"
+summary = "Realistic graphite-style forensic facial composite stencils drawn to a consistent 200x260 pt head scale: head & jaw, eyes, eyebrows, noses, mouths, ears, hairstyles, mustaches, beards, eyewear, headwear, and distinguishing marks."
+when_to_use = "Use for facial composite sketches, character portraits, witness descriptions, and illustrated personas."
+tags = ["sketch", "portrait", "face", "forensic", "composite", "identikit", "drawing"]

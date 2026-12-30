@@ -1,0 +1,15 @@
+{
+  "name": "Hairstyle",
+  "description": "Layered graphite-shaded hairstyle crowning the 200 pt Head & Jaw (10 styles).",
+  "when_to_use": "Place over the top of Head & Jaw; drop a color swatch to change hair shade.",
+  "magnets_help": "Crown center magnet.",
+  "params": {
+    "style": "Style",
+    "part": "Part"
+  },
+  "param_help": {
+    "style": "Haircut / style silhouette.",
+    "part": "Hair part side for parted styles."
+  },
+  "examples": []
+}

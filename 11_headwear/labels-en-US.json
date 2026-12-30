@@ -1,0 +1,13 @@
+{
+  "name": "Headwear",
+  "description": "Graphite-shaded hat or headwear sized for the 200 pt Head & Jaw (5 styles).",
+  "when_to_use": "Place over the top of Head & Jaw.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style"
+  },
+  "param_help": {
+    "style": "Baseball Cap, Beanie, Fedora, Hood, or Bandana."
+  },
+  "examples": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ears",
+  "description": "Realistic left and right ears sized to straddle the 200 pt Head & Jaw.",
+  "when_to_use": "Place behind Head & Jaw aligned with the eyes and nose base.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style",
+    "earrings": "Earrings"
+  },
+  "param_help": {
+    "style": "Close, Protruding, Small, or Large.",
+    "earrings": "Optional Studs or Hoops."
+  },
+  "examples": []
+}

@@ -1,0 +1,49 @@
+{
+  "api": 1,
+  "name": "Hairstyle",
+  "keywords": [
+    "hair",
+    "hairstyle",
+    "hairdo",
+    "bald",
+    "curly",
+    "bob",
+    "long",
+    "spiky",
+    "receding",
+    "portrait",
+    "sketch"
+  ],
+  "default_size": [
+    224,
+    190
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Short Parted",
+      "Buzz",
+      "Receding",
+      "Spiky",
+      "Curly",
+      "Bob",
+      "Long Straight",
+      "Long Wavy",
+      "Bun / Topknot",
+      "Bald"
+    ],
+    "part": [
+      "Left",
+      "Center",
+      "Right"
+    ]
+  },
+  "default_values": {
+    "style": "Short Parted",
+    "part": "Left"
+  }
+}

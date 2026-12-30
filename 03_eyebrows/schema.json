@@ -1,0 +1,38 @@
+{
+  "api": 1,
+  "name": "Eyebrows",
+  "keywords": [
+    "eyebrows",
+    "brows",
+    "expression",
+    "portrait",
+    "sketch",
+    "forensic"
+  ],
+  "default_size": [
+    156,
+    28
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Natural",
+      "Arched",
+      "Straight",
+      "Bushy",
+      "Thin",
+      "Unibrow"
+    ],
+    "tilt": "f:-1.0..=1.0",
+    "thickness": "f:0.6..=1.6"
+  },
+  "default_values": {
+    "style": "Natural",
+    "tilt": 0.0,
+    "thickness": 1.0
+  }
+}

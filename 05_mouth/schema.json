@@ -1,0 +1,43 @@
+{
+  "api": 1,
+  "name": "Mouth",
+  "keywords": [
+    "mouth",
+    "lips",
+    "smile",
+    "frown",
+    "expression",
+    "portrait",
+    "sketch",
+    "forensic"
+  ],
+  "default_size": [
+    92,
+    36
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "expression": [
+      "Neutral",
+      "Slight Smile",
+      "Frown",
+      "Grimace",
+      "Open"
+    ],
+    "fullness": [
+      "Thin",
+      "Medium",
+      "Full"
+    ],
+    "width": "f:0.75..=1.25"
+  },
+  "default_values": {
+    "expression": "Neutral",
+    "fullness": "Medium",
+    "width": 1.0
+  }
+}

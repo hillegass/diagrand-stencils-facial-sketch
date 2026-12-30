@@ -1,0 +1,37 @@
+{
+  "api": 1,
+  "name": "Beard",
+  "keywords": [
+    "beard",
+    "goatee",
+    "stubble",
+    "van dyke",
+    "chinstrap",
+    "mutton chops",
+    "facial hair",
+    "sketch"
+  ],
+  "default_size": [
+    188,
+    136
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Short Boxed",
+      "Stubble",
+      "Goatee",
+      "Van Dyke",
+      "Chinstrap",
+      "Full",
+      "Mutton Chops"
+    ]
+  },
+  "default_values": {
+    "style": "Short Boxed"
+  }
+}

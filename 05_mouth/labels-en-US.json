@@ -1,0 +1,17 @@
+{
+  "name": "Mouth",
+  "description": "Realistic graphite-shaded mouth with Cupid's bow, shadowed upper lip, lower lip highlight, and chin shadow.",
+  "when_to_use": "Place on the lower third of Head & Jaw.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "expression": "Expression",
+    "fullness": "Fullness",
+    "width": "Width"
+  },
+  "param_help": {
+    "expression": "Neutral, Slight Smile, Frown, Grimace, or Open.",
+    "fullness": "Thin, Medium, or Full lips.",
+    "width": "Scales mouth width (0.75..=1.25)."
+  },
+  "examples": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Head & Jaw",
+  "description": "Realistic graphite-shaded head, jaw, and neck base (200 \u00d7 260 pt reference scale).",
+  "when_to_use": "Place first as the base for layering facial features.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "shape": "Face Shape",
+    "jaw_width": "Jaw Width",
+    "age_lines": "Age Lines"
+  },
+  "param_help": {
+    "shape": "Overall cranial and jaw silhouette.",
+    "jaw_width": "Narrows or widens the lower jawline (0.75..=1.25).",
+    "age_lines": "Forehead creases and nasolabial folds."
+  },
+  "examples": []
+}

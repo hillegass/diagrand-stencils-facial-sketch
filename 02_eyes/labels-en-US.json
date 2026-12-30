@@ -1,0 +1,21 @@
+{
+  "name": "Eyes",
+  "description": "Realistic graphite-sketched pair of eyes with eyelid creases, shaded irises, catchlights, and under-eye shadows.",
+  "when_to_use": "Place across the upper-middle of Head & Jaw.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "shape": "Eye Shape",
+    "spacing": "Spacing",
+    "openness": "Openness",
+    "gaze": "Gaze",
+    "under_eye": "Under-Eye Lines"
+  },
+  "param_help": {
+    "shape": "Almond, Round, Hooded, Narrow, Downturned, or Upturned.",
+    "spacing": "Distance between eyes (0.8..=1.2).",
+    "openness": "Vertical aperture of eyelids (0.65..=1.3).",
+    "gaze": "Pupil direction.",
+    "under_eye": "Adds soft lower-lid crease and shading."
+  },
+  "examples": []
+}

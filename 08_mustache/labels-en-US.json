@@ -1,0 +1,13 @@
+{
+  "name": "Mustache",
+  "description": "Realistic graphite-sketched mustache (6 styles).",
+  "when_to_use": "Place between Nose base and Mouth.",
+  "magnets_help": "Center magnet.",
+  "params": {
+    "style": "Style"
+  },
+  "param_help": {
+    "style": "Chevron, Pencil, Handlebar, Walrus, Horseshoe, or Stubble."
+  },
+  "examples": []
+}

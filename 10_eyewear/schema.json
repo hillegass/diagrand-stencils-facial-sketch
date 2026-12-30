@@ -1,0 +1,37 @@
+{
+  "api": 1,
+  "name": "Eyewear",
+  "keywords": [
+    "glasses",
+    "eyewear",
+    "sunglasses",
+    "aviator",
+    "spectacles",
+    "portrait",
+    "sketch"
+  ],
+  "default_size": [
+    168,
+    48
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Rectangular",
+      "Round",
+      "Aviator",
+      "Cat-Eye",
+      "Rimless",
+      "Sunglasses"
+    ],
+    "tinted": "bool"
+  },
+  "default_values": {
+    "style": "Rectangular",
+    "tinted": false
+  }
+}

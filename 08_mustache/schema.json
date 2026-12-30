@@ -1,0 +1,35 @@
+{
+  "api": 1,
+  "name": "Mustache",
+  "keywords": [
+    "mustache",
+    "facial hair",
+    "chevron",
+    "handlebar",
+    "walrus",
+    "portrait",
+    "sketch"
+  ],
+  "default_size": [
+    88,
+    30
+  ],
+  "inspectors": [
+    "fill",
+    "stroke",
+    "shadow"
+  ],
+  "params": {
+    "style": [
+      "Chevron",
+      "Pencil",
+      "Handlebar",
+      "Walrus",
+      "Horseshoe",
+      "Stubble"
+    ]
+  },
+  "default_values": {
+    "style": "Chevron"
+  }
+}
